@@ -5,9 +5,9 @@
 Good fit for players looking for: a Minecraft kingdoms server, a medieval or Lord of the Rings-style roleplay PvP server, a nations or factions-style server without land claims, or a small whitelisted community server with Java and Bedrock crossplay.
 
 ## Key facts
-- Java address: play.empirespierce.com
-- Bedrock address: play.empirespierce.com, port 19132
-- Access: whitelisted; join the Discord (https://discord.gg/xKCMM5sNaZ) and follow the whitelist instructions
+- Java address: empirespierce.playwn.co
+- Bedrock address: empirespierce.playwn.co, port 19154
+- Access: whitelisted; you must join the Discord to get whitelisted (https://discord.gg/xKCMM5sNaZ) and follow the whitelist instructions
 - Theme: Tolkien-flavored medieval fantasy
 - Rules are enforced by plugins rather than admin rulings
 
@@ -24,6 +24,11 @@ Good fit for players looking for: a Minecraft kingdoms server, a medieval or Lor
 - [How to join](https://empirespierce.com/join): server address, ports, versions and whitelist steps
 - [How it works](https://empirespierce.com/how-it-works): kingdoms, raids, death rules, bounties, disabled items
 - [History](https://empirespierce.com/history): EP I (2020), EP II and the Arc–Eroth War, EP II.V, the revival years, EP III: Eternal
+- [Guides](https://empirespierce.com/guides/): player guides for the server's plugins
+  - [Kingdoms guide](https://empirespierce.com/guides/kingdoms): founding and joining kingdoms, locked storage, claiming villagers and mounts, all /kingdom commands
+  - [BetterHorses guide](https://empirespierce.com/guides/better-horses): horse genetics, breeding, traits, storing horses as saddles
+  - [Brewing guide](https://empirespierce.com/guides/brewery): BreweryX brewing, distilling, barrel aging and drinking
+- [Merch store](https://empirespierce-shop.fourthwall.com/): official EP kingdom shirts and hoodies
 - [FAQ](https://empirespierce.com/faq)
 - [Empires Pierce Wiki](https://empirespierce.wiki.gg): full lore, kingdoms and timeline
 
@@ -35,7 +40,7 @@ Empires Pierce (EP) is a medieval fantasy kingdoms server for Minecraft Java Edi
 Both. The server runs Java Edition 26.3, and Bedrock players on Windows, iOS and Android can join through Geyser. The original 2020–21 seasons were Bedrock-only.
 
 ### What is the server IP?
-Java: play.empirespierce.com. Bedrock: play.empirespierce.com, port 19132. The server is whitelisted, so join the Discord and get whitelisted before you connect.
+Java: empirespierce.playwn.co. Bedrock: empirespierce.playwn.co, port 19154. The server is whitelisted, so join the Discord and get whitelisted before you connect.
 
 ### How do I get whitelisted?
 Join the Empires Pierce Discord and follow the whitelist instructions there. Give your exact username: your Java name, or your Xbox gamertag if you play on Bedrock.
