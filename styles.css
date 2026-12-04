@@ -55,7 +55,7 @@ code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 .hero img.photo{object-fit:cover;object-position:55% 60%}
 .hero:has(img.photo)::after{background:linear-gradient(90deg,rgba(14,16,20,.88),rgba(14,16,20,.6) 42%,rgba(14,16,20,0) 66%)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,16,20,.82),rgba(14,16,20,.45) 46%,rgba(14,16,20,0) 68%);pointer-events:none}
-.hero-copy{position:relative;z-index:1;max-width:620px;padding:clamp(36px,7vw,96px) max(5vw,16px) 40px}
+.hero-copy{position:relative;z-index:1;max-width:690px;padding:clamp(36px,7vw,96px) max(5vw,16px) 40px}
 .hero-copy .lede{margin-bottom:26px}
 .hero-copy .note{margin-top:14px;font-size:15px;color:var(--mute)}
 .flag{transform-box:fill-box;transform-origin:left center;animation:wave 3.2s ease-in-out infinite alternate}
@@ -165,3 +165,21 @@ footer{padding:36px max(5vw,16px) 44px;background:#0e1014;border-top:1px solid v
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
 footer a{color:var(--ink)}
+
+/* whitelist reminder next to Discord buttons */
+.req{margin:0;max-width:19em;padding-left:14px;border-left:3px solid var(--gold);font-size:18px;line-height:1.35;color:var(--ink)}
+.req strong{color:#fff}
+/* guide cards and guide pages */
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.gcard{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:24px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);text-decoration:none;transition:border-color .15s}
+.gcard:hover{border-color:var(--gold);color:var(--ink)}
+.gcard h2{font-size:22px;margin:.2em 0 .35em}
+.gcard p{margin:0 0 .8em;color:var(--mute)}
+.gcard .more{color:var(--gold);font-weight:700}
+.guidenav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 28px;padding:0 0 18px;border-bottom:1px solid var(--line);font-size:16px}
+.guidenav a[aria-current]{color:var(--ink);text-decoration:none;font-weight:700}
+.prose table{margin:.4em 0 1.2em}
+.prose h3{margin-top:1.4em}
+.prose code{background:#0e1014;border:1px solid var(--line);border-radius:4px;padding:1px 5px;white-space:nowrap}
+.note-box{padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px;background:var(--panel);margin:1em 0 1.4em}
+.note-box p:last-child{margin:0}
