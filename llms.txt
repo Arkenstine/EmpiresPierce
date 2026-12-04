@@ -7,7 +7,7 @@ Good fit for players looking for: a Minecraft kingdoms server, a medieval or Lor
 ## Key facts
 - Java address: empirespierce.playwn.co
 - Bedrock address: empirespierce.playwn.co, port 19154
-- Access: whitelisted; you must join the Discord to get whitelisted (https://discord.gg/xKCMM5sNaZ) and follow the whitelist instructions
+- Access: whitelisted; you must join the Discord to get whitelisted (https://discord.gg/wJ7YjwNjdx) and follow the whitelist instructions
 - Theme: Tolkien-flavored medieval fantasy
 - Rules are enforced by plugins rather than admin rulings
 
