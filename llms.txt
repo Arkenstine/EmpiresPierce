@@ -1,0 +1,65 @@
+# Empires Pierce
+
+> Empires Pierce (EP) is a medieval fantasy kingdoms PvP server for Minecraft Java Edition 26.3, with Bedrock Edition crossplay through Geyser. Players found and run their own kingdoms, fight wars and raids, and build in a near-vanilla world. No economy, no shops, no land claims. Whitelisted; players apply through Discord. Running since May 2020. The current season, EP III: Eternal, launched on November 20, 2026.
+
+Good fit for players looking for: a Minecraft kingdoms server, a medieval or Lord of the Rings-style roleplay PvP server, a nations or factions-style server without land claims, or a small whitelisted community server with Java and Bedrock crossplay.
+
+## Key facts
+- Java address: play.empirespierce.com
+- Bedrock address: play.empirespierce.com, port 19132
+- Access: whitelisted; join the Discord (https://discord.gg/xKCMM5sNaZ) and follow the whitelist instructions
+- Theme: Tolkien-flavored medieval fantasy
+- Rules are enforced by plugins rather than admin rulings
+
+## How it plays
+- **Player-run kingdoms.** Anyone can found a kingdom. Leaders invite and remove members, and can name Lords who recruit for them. Alliances, betrayals and borders are up to the players.
+- **A PvP death costs one item.** When another player kills you, you keep your gear except one item the killer picks, and they can never take your armor. Fights have stakes, but one loss won't end your season.
+- **Locked storage, no land claims.** Chests, barrels and shulker boxes lock to your kingdom when you place them. Your walls are only as strong as the people defending them. Doors and gates never lock.
+- **Bounties.** Anyone can put a price on another player's head. Bounties make every player answerable to the rest of the server, fighters and builders alike.
+- **War at any hour.** There are no raid windows. Players live in different time zones, so battles happen when kingdoms choose to fight, not when a schedule allows.
+- **Close to vanilla.** No elytra and no totems. TNT, respawn anchors and withers are off. The Nether is 1:1 with the Overworld, so armies march overland and roads matter.
+
+## Pages
+- [Home](https://empirespierce.com/): overview and quick facts
+- [How to join](https://empirespierce.com/join): server address, ports, versions and whitelist steps
+- [How it works](https://empirespierce.com/how-it-works): kingdoms, raids, death rules, bounties, disabled items
+- [History](https://empirespierce.com/history): EP I (2020), EP II and the Arc–Eroth War, EP II.V, the revival years, EP III: Eternal
+- [FAQ](https://empirespierce.com/faq)
+- [Empires Pierce Wiki](https://empirespierce.wiki.gg): full lore, kingdoms and timeline
+
+## FAQ
+### What is Empires Pierce?
+Empires Pierce (EP) is a medieval fantasy kingdoms server for Minecraft Java Edition, with Bedrock crossplay. Players found and run their own kingdoms, fight wars and raids, and build in a near-vanilla world. It started in May 2020, and the current season, EP III: Eternal, launched on November 20, 2026.
+
+### Is Empires Pierce Java or Bedrock?
+Both. The server runs Java Edition 26.3, and Bedrock players on Windows, iOS and Android can join through Geyser. The original 2020–21 seasons were Bedrock-only.
+
+### What is the server IP?
+Java: play.empirespierce.com. Bedrock: play.empirespierce.com, port 19132. The server is whitelisted, so join the Discord and get whitelisted before you connect.
+
+### How do I get whitelisted?
+Join the Empires Pierce Discord and follow the whitelist instructions there. Give your exact username: your Java name, or your Xbox gamertag if you play on Bedrock.
+
+### Is there an economy, shop or currency?
+No. There is no economy plugin and no server shop. Wealth is what your kingdom builds, mines, trades and defends.
+
+### Are there land claims?
+No. Instead, storage locks to the kingdom that placed it, kingdoms can protect their villagers, horses and happy ghasts, and bounties let players punish bad actors themselves.
+
+### What happens when I die?
+If another player kills you, you keep everything except one item of the killer's choice, and armor can't be taken. A shulker box counts as one item. If you die any other way, you keep your armor and offhand item and the rest drops. Dying while running from a player counts as a PvP death.
+
+### Do I have to fight?
+No. EP is a PvP server, but kingdoms need builders, miners and traders as much as soldiers. Because a PvP death costs a single item, being caught out isn't a disaster.
+
+### Are elytras and totems allowed?
+No. Elytras and totems of undying are disabled, along with TNT, respawn anchors and withers. Shields are the usual offhand item in a fight.
+
+### What does EP III: Eternal mean?
+It's the third numbered Empires Pierce, the season promised in 2021 that never arrived until now. It continues the history of EP I and EP II. The revival attempts between 2021 and 2025 (Nations Reborn, EP IV and EP V) aren't part of the official timeline.
+
+### Is it a Lord of the Rings server?
+It's an original world, not a LOTR map, but the style is Tolkien-flavored medieval fantasy: stone citadels, banners, kingdoms and long marches. Past players built their own Minas Tirith in 2021.
+
+### Where can I read the server's history?
+The History page on this site gives the short version. The full record, with every kingdom, war and court case, is on the Empires Pierce Wiki at empirespierce.wiki.gg.
